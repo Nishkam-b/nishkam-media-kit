@@ -89,6 +89,10 @@
     .credential .mark{font-family:var(--display);font-size:18px;color:var(--red);font-weight:700;margin-bottom:auto}
     .credential h3{font-size:30px;line-height:1.08;margin:34px 0 12px}
     .credential p{margin:0;color:var(--muted);font-size:14px}
+    .brand-history{border:1px solid var(--line);background:var(--surface);display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .brand-name{min-width:0;min-height:112px;padding:25px 28px;display:flex;align-items:center;overflow-wrap:anywhere;font-family:var(--display);font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .brand-name:nth-child(3n){border-right:0}
+    .brand-more{grid-column:1 / -1;min-height:82px;border-right:0;border-bottom:0;color:var(--muted);font-family:var(--body);font-size:14px;font-weight:600;line-height:1.4}
     .insights-wrap{display:grid;grid-template-columns:1.18fr .82fr;gap:18px}
     .metrics-panel,.audience-panel,.youtube-panel{background:var(--surface);border:1px solid var(--line);padding:34px}
     .panel-kicker{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
@@ -158,6 +162,10 @@
       .credential{min-height:0;border-right:0;border-bottom:1px solid var(--line)}
       .credential:last-child{border-bottom:0}
       .credential .mark{margin-bottom:28px}
+      .brand-history{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .brand-name,.brand-name:nth-child(3n){border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+      .brand-name:nth-child(2n){border-right:0}
+      .brand-more{border-right:0}
       .youtube-panel{grid-template-columns:1fr 1fr;gap:26px}.yt-lead{grid-column:1 / -1}
       .collab-grid{grid-template-columns:repeat(2,1fr)}
       .cta{grid-template-columns:1fr;align-items:start}
@@ -174,6 +182,7 @@
       .section{padding-bottom:76px}.section-head{margin-bottom:28px}h2{font-size:42px}
       .big-reason{padding:30px;min-height:330px}.big-reason h3{font-size:34px}.big-reason .num{font-size:78px}
       .reason{padding:24px}.metrics-panel,.audience-panel,.youtube-panel{padding:24px}
+      .brand-name{min-height:92px;padding:20px;font-size:25px}.brand-more{font-size:12px}
       .metric{padding:20px 14px}.metric strong{font-size:31px}.proofline{gap:18px}
       .youtube-panel{grid-template-columns:1fr}.yt-lead{grid-column:auto}.yt-list{grid-template-columns:1fr 1fr}
       .rates{grid-template-columns:1fr}.rate{padding:27px 24px;min-height:130px}.price{font-size:40px}
@@ -240,8 +249,21 @@
         </div>
       </section>
 
+      <section class="section" aria-labelledby="brands-title">
+        <div class="section-head"><div class="section-index">03 / BRAND HISTORY</div><h2 id="brands-title">Previously worked with</h2></div>
+        <div class="brand-history" aria-label="Selected previous brand collaborations">
+          <div class="brand-name">Suno</div>
+          <div class="brand-name">Wondershare</div>
+          <div class="brand-name">GravityWrite</div>
+          <div class="brand-name">Hostinger</div>
+          <div class="brand-name">Google</div>
+          <div class="brand-name">Meta</div>
+          <div class="brand-name brand-more">And many more AI tools</div>
+        </div>
+      </section>
+
       <section class="section" aria-labelledby="audience-title">
-        <div class="section-head"><div class="section-index">03 / AUDIENCE</div><h2 id="audience-title">A high-intent community of creative adopters</h2></div>
+        <div class="section-head"><div class="section-index">04 / AUDIENCE</div><h2 id="audience-title">A high-intent community of creative adopters</h2></div>
         <div class="insights-wrap">
           <article class="metrics-panel">
             <div class="panel-kicker"><h3>Instagram momentum</h3><span>25 Aug–21 Sep 2026</span></div>
@@ -281,7 +303,7 @@
       </section>
 
       <section class="section" id="rates" aria-labelledby="rates-title">
-        <div class="section-head"><div class="section-index">04 / PARTNERSHIPS</div><h2 id="rates-title">Clear formats. Straightforward rates.</h2></div>
+        <div class="section-head"><div class="section-index">05 / PARTNERSHIPS</div><h2 id="rates-title">Clear formats. Straightforward rates.</h2></div>
         <div class="rates">
           <article class="rate"><div><small>Instagram</small><h3>1 sponsored Reel</h3></div><div class="price">$499</div></article>
           <article class="rate"><div><small>YouTube</small><h3>1 sponsored Short</h3></div><div class="price">$299</div></article>
@@ -292,7 +314,7 @@
       </section>
 
       <section class="section" aria-labelledby="formats-title">
-        <div class="section-head"><div class="section-index">05 / CREATIVE RANGE</div><h2 id="formats-title">Made to explain, demonstrate and convert</h2></div>
+        <div class="section-head"><div class="section-index">06 / CREATIVE RANGE</div><h2 id="formats-title">Made to explain, demonstrate and convert</h2></div>
         <div class="collab-grid">
           <article class="collab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 5h11v14H8z"/><path d="M5 8H3v11h11v-2"/><path d="m12 9 4 3-4 3z"/></svg><h3>Product demos</h3><p>Show the “aha” moment, not just the feature list.</p></article>
           <article class="collab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19V7l8-4 8 4v12l-8 2z"/><path d="M12 3v18M4 7l8 4 8-4"/></svg><h3>Tool launches</h3><p>Turn new capabilities into timely, clear stories.</p></article>
